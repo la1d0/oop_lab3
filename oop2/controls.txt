@@ -1,0 +1,15 @@
+up w
+down s
+left a
+right d
+wait x
+ability0 0
+ability1 1
+ability2 2
+ability3 3
+learn e
+upgrade u
+item i
+save k
+load l
+menu q
